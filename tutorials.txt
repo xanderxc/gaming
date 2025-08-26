@@ -1,0 +1,49 @@
+fundamentals:
+1. document:  https://docs.godotengine.org/en/stable/?utm_source=chatgpt.com
+2. GDQuest’s "Learn GDScript From Zero" can skip this for now. 
+3. https://christinec-dev.medium.com/the-book-of-nodes-2d-16f13691ac5f
+4. https://christinec-dev.medium.com/the-book-of-nodes-2d-16f13691ac5f
+
+2d character move:
+https://www.youtube.com/watch?app=desktop&v=PPd54cbmH7Q&utm_source=chatgpt.com&ab_channel=RobinLamb
+https://www.youtube.com/watch?v=kw1iI69kW6o&ab_channel=CodeWithRo
+https://www.youtube.com/watch?v=xYVi2Zdt16M&ab_channel=Botnamix
+https://indiegameacademy.com/how-to-make-a-smooth-movement-system-for-a-2d-platformer-in-godot/?utm_source=chatgpt.com
+https://www.youtube.com/watch?v=Gp_98cuqXUY&t=950s&ab_channel=fornclake
+https://www.youtube.com/watch?v=xYVi2Zdt16M&ab_channel=Botnamix
+https://indiegameacademy.com/how-to-make-a-smooth-movement-system-for-a-2d-platformer-in-godot/?utm_source=chatgpt.com
+https://www.youtube.com/watch?app=desktop&v=PPd54cbmH7Q&utm_source=chatgpt.com&ab_channel=RobinLamb
+
+
+
+2d environment:
+https://docs.godotengine.org/en/latest/tutorials/2d/using_tilemaps.html?utm_source=chatgpt.com
+https://www.gotut.net/2d-tilemaps-in-godot-4/?utm_source=chatgpt.com
+https://medium.com/codex/the-power-of-godots-2d-tilemaps-997dd2293e82
+https://www.youtube.com/watch?v=rckLxmH_fK0&ab_channel=DevWorm
+https://catlikecoding.com/godot/true-top-down-2d/1-tile-map/?utm_source=chatgpt.com
+
+
+
+
+
+
+2d games:
+https://forum.godotengine.org/t/make-a-2d-action-adventure-rpg-in-godot-4/52120/5?utm_source=chatgpt.com
+https://www.youtube.com/playlist?list=PLfcCiyd_V9GH8M9xd_QKlyU8jryGcy3Xa
+https://www.youtube.com/watch?v=Luf2Kr5s3BM&ab_channel=Chris%27Tutorials
+
+
+
+isometric: 
+https://godotengine.org/asset-library/asset/112?utm_source=chatgpt.com
+https://www.youtube.com/watch?v=8HvcHtauKoc&ab_channel=ThinkWithGames
+https://forum.godotengine.org/t/2d-8-way-isometric-movement/103108/5?utm_source=chatgpt.com
+https://en.wikipedia.org/wiki/Isometric_video_game_graphics?utm_source=chatgpt.com
+
+
+
+dialog:
+https://www.youtube.com/watch?v=LMSbPkNgnWA&ab_channel=DevWorm
+https://www.youtube.com/watch?v=Ur9j3c5_of0&ab_channel=StevePixelFace
+https://www.youtube.com/watch?v=7CCofjq_dHM&ab_channel=DevWorm
